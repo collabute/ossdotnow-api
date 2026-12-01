@@ -26,24 +26,24 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^3",
-    "@better-auth/drizzle-adapter": "1.6.9",
-    "@hono/node-server": "^1.13.8",
+    "@ai-sdk/openai": "^3.0.147",
+    "@better-auth/drizzle-adapter": "1.6.35",
+    "@hono/node-server": "^1.19.18",
     "@octokit/core": "^7.0.2",
     "@octokit/plugin-rest-endpoint-methods": "^16.0.0",
     "@trpc/server": "^11.4.2",
     "@unkey/ratelimit": "^2.0.0",
     "@upstash/redis": "^1.35.1",
-    "ai": "^6",
-    "better-auth": "1.6.9",
+    "ai": "^6.0.341",
+    "better-auth": "1.6.35",
     "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.2",
-    "hono": "^4.7.11",
+    "hono": "^4.13.16",
     "postgres": "^3.4.7",
-    "resend": "^6.12.2",
+    "resend": "^6.13.0",
     "superjson": "^2.2.2",
     "uploadthing": "^7.7.2",
-    "zod": "^3.25.67"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.29.0",
@@ -52,7 +52,10 @@
     "eslint": "^9.29.0",
     "globals": "^16.2.0",
     "typescript": "5.8.3",
-    "typescript-eslint": "^8.33.1"
+    "typescript-eslint": "^8.73.0"
+  },
+  "overrides": {
+    "effect": "^3.22.1"
   },
   "engines": {
     "bun": ">=1.2.13"
